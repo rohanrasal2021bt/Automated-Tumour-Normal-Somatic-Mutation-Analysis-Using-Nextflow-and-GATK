@@ -1,0 +1,50 @@
+# Sequencing reads and alignments
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.crai
+data/raw/
+
+# Reference genomes and indexes
+*.fa
+*.fasta
+*.fna
+*.fai
+*.dict
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+data/reference/
+
+# Variant files and generated analysis outputs
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+*.csi
+results/
+
+# Nextflow runtime files
+work/
+.nextflow/
+.nextflow.log*
+trace*.txt
+timeline*.html
+report*.html
+dag*.svg
+
+# Temporary files, logs, and credentials
+tmp/
+temp/
+*.tmp
+*.log
+.env
+*.pem
+*.key
+id_rsa*

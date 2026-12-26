@@ -1,0 +1,3 @@
+sample,role,run_accession,library_name,fastq_1,fastq_2
+HCC1395BL,normal,SRR7890880,WES_FD_N_1,http://ftp.sra.ebi.ac.uk/vol1/fastq/SRR789/000/SRR7890880/SRR7890880_1.fastq.gz,http://ftp.sra.ebi.ac.uk/vol1/fastq/SRR789/000/SRR7890880/SRR7890880_2.fastq.gz
+HCC1395,tumor,SRR7890879,WES_FD_T_1,http://ftp.sra.ebi.ac.uk/vol1/fastq/SRR789/009/SRR7890879/SRR7890879_1.fastq.gz,http://ftp.sra.ebi.ac.uk/vol1/fastq/SRR789/009/SRR7890879/SRR7890879_2.fastq.gz
